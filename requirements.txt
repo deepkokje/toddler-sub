@@ -1,0 +1,8 @@
+faster-whisper>=1.1.0
+# av 19 removed the metadata_errors arg that faster-whisper 1.2.1 still passes to av.open().
+av<19
+numpy
+streamlit>=1.40
+pandas
+# Optional, for background-noise removal (large install, pulls in PyTorch):
+# demucs
